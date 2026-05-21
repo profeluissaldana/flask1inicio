@@ -1,0 +1,25 @@
+body{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+button{
+    width: 200px;
+    height: 40px;
+    font-size: 30px;
+    background-color: brown;
+    color: beige;
+    border-radius: 10px;
+    cursor: pointer;
+
+}
+
+header{
+    margin: 20px;
+    
+}
+
+main{
+    margin:20px;
+}
